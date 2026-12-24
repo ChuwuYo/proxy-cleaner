@@ -134,3 +134,9 @@ wails build -ldflags="-X main.Version=0.0.8"
 ## Contribution
 
 Contributions of any form are welcome! If you have any suggestions or find bugs, please feel free to submit an Issue or Pull Request.
+
+## License
+
+[AGPL-3.0](LICENSE)
+
+> **Author's Note (No Claude):** While this repository remains under the standard AGPL-3.0 License for ecosystem compatibility—and the license governs legal permissions—existing open-source licenses do not explicitly address AI scraping or training. To state the author's personal stance clearly: Anthropic and its products (including Claude, Claude Code, and ClaudeBot) are not welcome to scrape, train on, or use this codebase.
